@@ -6,11 +6,11 @@
 Предложение после: 
 Сборщик собирает мебель по инструкции из запчастей с помощью отвертки 
 
-IDF0:
+IDF0:  
 ![IFD0](https://github.com/Welpodron/welpodron.github.io/blob/main/Lab1/model.jpg)
 
-Диаграмма классов:
+Диаграмма классов:  
 ![Диаграмма классов](https://github.com/Welpodron/welpodron.github.io/blob/main/Lab1/class.jpg)
 
-Диаграмма прецедентов:
+Диаграмма прецедентов:  
 ![Диаграмма прецедентов](https://github.com/Welpodron/welpodron.github.io/blob/main/Lab1/usecase.jpg)
